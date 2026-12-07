@@ -104,6 +104,20 @@ Pour un technicien ou administrateur SISR, ces choix ont des conséquences concr
 
 - **16 novembre 2026 — Amazon CloudWatch Logs : politiques de rétention au niveau du compte.** AWS permet d'appliquer des règles de conservation des journaux à plusieurs groupes de logs. **Intérêt BTS SIO SISR :** définir une politique de journalisation cohérente pour la supervision, les investigations de sécurité et la maîtrise des coûts. [Source : AWS](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/)
 
+## Veille hebdomadaire — 7 décembre 2026
+
+- **25 novembre 2026 — Proxmox VE 9.3.** La version améliore la gestion centralisée des chemins d'accès au stockage SAN, les snapshots LVM et le suivi des VM lors des migrations et sauvegardes. **Intérêt BTS SIO SISR :** préparer une mise à niveau de cluster, comprendre la redondance des chemins de stockage et vérifier la restauration des VM. [Communiqué officiel Proxmox](https://proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-3)
+
+- **1er décembre 2026 — Proxmox et TrueNAS.** Proxmox annonce l'arrivée de TrueNAS parmi ses fournisseurs de solutions de stockage fondées sur OpenZFS. **Intérêt BTS SIO SISR :** étudier les architectures de stockage partagé et vérifier les matrices de compatibilité avant un déploiement. [Communiqués officiels Proxmox](https://www.proxmox.com/en/about/company-details/press-releases/?rCH=2)
+
+- **2 décembre 2026 — Proxmox Datacenter Manager 1.2.** La nouvelle version apporte des dossiers distants, des consoles pour les invités et des opérations groupées pour faciliter l'administration de plusieurs clusters. **Intérêt BTS SIO SISR :** centraliser l'exploitation de plusieurs infrastructures et organiser les interventions de maintenance. [Annonce officielle Proxmox](https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187924/)
+
+- **1er décembre 2026 — Google Cloud VPC : adresses internes statiques pour Private Service Connect.** La fonctionnalité est disponible en production et permet de conserver des adresses IPv4 ou IPv6 internes réservées lors du remplacement d'une VM ou d'une interface. **Intérêt BTS SIO SISR :** stabiliser les points de connexion privés et faciliter la maintenance des services réseau. [Notes officielles VPC](https://docs.cloud.google.com/vpc/docs/release-notes)
+
+- **2 décembre 2026 — Google Compute Engine : contrôleur de haute disponibilité (préversion).** En cas de perturbation zonale, le contrôleur peut redémarrer une VM dans une zone secondaire avec ses disques régionaux et rediriger le trafic. **Intérêt BTS SIO SISR :** comparer la haute disponibilité cloud à celle d'un cluster Proxmox et tester les délais de reprise ; une préversion ne doit pas être assimilée à une garantie de production. [Notes officielles Compute Engine](https://docs.cloud.google.com/compute/docs/release-notes)
+
+- **2 décembre 2026 — Google Kubernetes Engine : optimisation des réservations mémoire des nœuds.** Google annonce que certaines nouvelles versions de GKE peuvent libérer 10 à 15 % de mémoire supplémentaire pour les workloads grâce à un calcul des réservations tenant compte de la densité des pods. **Intérêt BTS SIO SISR :** mesurer la capacité réellement disponible, dimensionner les clusters et optimiser les coûts sans négliger la stabilité. [Notes officielles GKE](https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-new-features)
+
 ## Conclusion — tendances et intérêt professionnel
 
 Sur la période étudiée, quatre tendances ressortent : **la virtualisation évolue** (nouvelles versions, ARM64 et gestion de clusters) ; **le cloud se développe autour de l’IA**, ce qui accroît les besoins en GPU, réseau, stockage, énergie et centres de données ; **la sécurité et la disponibilité dépendent d’une chaîne complète**, de l’hyperviseur aux services cloud et aux outils d’administration ; enfin, **les coûts, la souveraineté et la réversibilité** pèsent davantage dans le choix des architectures.
