@@ -118,6 +118,18 @@ Pour un technicien ou administrateur SISR, ces choix ont des conséquences concr
 
 - **2 décembre 2026 — Google Kubernetes Engine : optimisation des réservations mémoire des nœuds.** Google annonce que certaines nouvelles versions de GKE peuvent libérer 10 à 15 % de mémoire supplémentaire pour les workloads grâce à un calcul des réservations tenant compte de la densité des pods. **Intérêt BTS SIO SISR :** mesurer la capacité réellement disponible, dimensionner les clusters et optimiser les coûts sans négliger la stabilité. [Notes officielles GKE](https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-new-features)
 
+## Veille hebdomadaire — 14 décembre 2026
+
+- **8 décembre 2026 — GKE : retrait de versions vulnérables du plan de contrôle (CVE-2026-124275).** Google retire les versions non corrigées antérieures aux correctifs de la vague 2026-R52 pour la création de clusters. **Intérêt BTS SIO SISR :** inventorier les versions, vérifier les correctifs disponibles et adapter les configurations qui imposent une version précise. [Notes officielles GKE](https://docs.cloud.google.com/kubernetes-engine/docs/release-notes)
+
+- **8 décembre 2026 — GKE : dimensionnement automatique des pods.** À partir de la version 1.37.2-gke.1325000, le Horizontal Pod Autoscaler prend en charge les demandes CPU et mémoire définies au niveau du pod. **Intérêt BTS SIO SISR :** dimensionner les ressources et ajuster automatiquement la capacité des applications conteneurisées. [Notes officielles GKE](https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-new-features)
+
+- **9 décembre 2026 — GKE : virtualisation imbriquée.** Les classes de calcul personnalisées permettent de déclarer la virtualisation imbriquée sur les clusters Standard et Autopilot compatibles à partir de la version 1.37.0-gke.4713000. **Intérêt BTS SIO SISR :** comprendre les couches d'hyperviseurs et les contraintes de déploiement de VM dans une infrastructure virtualisée. [Notes officielles GKE](https://docs.cloud.google.com/kubernetes-engine/docs/release-notes)
+
+- **9 décembre 2026 — GKE : préprovisionnement des groupes de points de terminaison réseau (NEG).** La fonctionnalité est disponible en production à partir de la version 1.36.2-gke.3104000 et permet de préparer des groupes réseau zonaux avant le déploiement des charges. **Intérêt BTS SIO SISR :** automatiser la préparation des backends d'équilibrage de charge indépendamment du déploiement applicatif. [Notes officielles GKE](https://docs.cloud.google.com/kubernetes-engine/docs/release-notes)
+
+- **10 décembre 2026 — Compute Engine : Hyperdisk Throughput sur les machines A4.** Google annonce la disponibilité générale de ce stockage sur A4, avec des plafonds annoncés de 10 000 Mio/s et 40 000 IOPS. **Intérêt BTS SIO SISR :** distinguer débit et IOPS, dimensionner le stockage des VM selon les besoins et vérifier les limites de performance. [Notes officielles Compute Engine](https://docs.cloud.google.com/compute/docs/release-notes/)
+
 ## Conclusion — tendances et intérêt professionnel
 
 Sur la période étudiée, quatre tendances ressortent : **la virtualisation évolue** (nouvelles versions, ARM64 et gestion de clusters) ; **le cloud se développe autour de l’IA**, ce qui accroît les besoins en GPU, réseau, stockage, énergie et centres de données ; **la sécurité et la disponibilité dépendent d’une chaîne complète**, de l’hyperviseur aux services cloud et aux outils d’administration ; enfin, **les coûts, la souveraineté et la réversibilité** pèsent davantage dans le choix des architectures.
